@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T18:01:08.256826",
+  "timestamp": "2026-12-04T19:01:47.549348",
   "summary": {
     "total_sites": 9,
     "success_sites": 9,
@@ -8,18 +8,18 @@
   "sites": {
     "玩偶": {
       "site_name": "玩偶",
-      "best_url": "https://www.wogg.net",
+      "best_url": "https://woggpan.888484.xyz",
       "status": "success",
       "urls": [
         {
-          "url": "https://www.wogg.net",
-          "latency": 1.0,
+          "url": "https://woggpan.888484.xyz",
+          "latency": 2.48,
           "has_keyword": true,
           "is_best": true
         },
         {
-          "url": "https://woggpan.888484.xyz",
-          "latency": 1.98,
+          "url": "https://www.wogg.net",
+          "latency": 3.32,
           "has_keyword": true,
           "is_best": false
         }
@@ -32,25 +32,25 @@
       "urls": [
         {
           "url": "https://333.333291.xyz",
-          "latency": 0.33,
+          "latency": 0.39,
           "has_keyword": true,
           "is_best": true
         },
         {
-          "url": "https://www.muoua.top",
-          "latency": 0.37,
+          "url": "https://123.666291.xyz",
+          "latency": 0.49,
           "has_keyword": true,
           "is_best": false
         },
         {
           "url": "https://666.666291.xyz",
-          "latency": 0.52,
+          "latency": 0.65,
           "has_keyword": true,
           "is_best": false
         },
         {
-          "url": "https://123.666291.xyz",
-          "latency": 0.67,
+          "url": "https://www.muoua.top",
+          "latency": 0.74,
           "has_keyword": true,
           "is_best": false
         }
@@ -63,13 +63,13 @@
       "urls": [
         {
           "url": "http://tvpanpan.site",
-          "latency": 0.34,
+          "latency": 0.36,
           "has_keyword": true,
           "is_best": true
         },
         {
           "url": "https://www.mmpanpan.site",
-          "latency": 1.7,
+          "latency": 1.0,
           "has_keyword": true,
           "is_best": false
         }
@@ -82,7 +82,7 @@
       "urls": [
         {
           "url": "http://sd.sduc.site",
-          "latency": 0.62,
+          "latency": 1.42,
           "has_keyword": true,
           "is_best": true
         },
@@ -98,24 +98,24 @@
     },
     "多多": {
       "site_name": "多多",
-      "best_url": "https://yydsys.de5.net",
+      "best_url": "https://tv.214521.xyz",
       "status": "success",
       "urls": [
         {
-          "url": "https://yydsys.de5.net",
-          "latency": 0.72,
+          "url": "https://tv.214521.xyz",
+          "latency": 0.71,
           "has_keyword": true,
           "is_best": true
         },
         {
-          "url": "https://pan.yydsys.de",
-          "latency": 1.57,
+          "url": "https://yydsys.de5.net",
+          "latency": 0.99,
           "has_keyword": true,
           "is_best": false
         },
         {
-          "url": "https://tv.214521.xyz",
-          "latency": 1.76,
+          "url": "https://pan.yydsys.de",
+          "latency": 2.23,
           "has_keyword": true,
           "is_best": false
         },
@@ -136,7 +136,7 @@
       "urls": [
         {
           "url": "https://woog.430520.xyz",
-          "latency": 0.7,
+          "latency": 0.91,
           "has_keyword": true,
           "is_best": true
         },
@@ -160,20 +160,22 @@
     },
     "花卷": {
       "site_name": "花卷",
-      "best_url": "https://www.hjzhencai.top",
+      "best_url": "https://www.huanjuanwp.shop",
       "status": "success",
       "urls": [
         {
-          "url": "https://www.hjzhencai.top",
-          "latency": 0.48,
+          "url": "https://www.huanjuanwp.shop",
+          "latency": 1.51,
           "has_keyword": true,
           "is_best": true
         },
         {
-          "url": "https://www.huanjuanwp.shop",
-          "latency": 2.96,
-          "has_keyword": true,
-          "is_best": false
+          "url": "https://www.hjzhencai.top",
+          "latency": null,
+          "has_keyword": false,
+          "is_best": false,
+          "error_type": "timeout",
+          "error_detail": "超时"
         }
       ]
     },
@@ -202,7 +204,7 @@
         },
         {
           "url": "http://xhban.xyz",
-          "latency": 0.14,
+          "latency": 0.05,
           "has_keyword": true,
           "is_best": false
         }
@@ -227,7 +229,7 @@
         },
         {
           "url": "http://103.40.14.172:12512",
-          "latency": 0.12,
+          "latency": 0.13,
           "has_keyword": true,
           "is_best": false
         }
@@ -237,12 +239,6 @@
   "history": {
     "玩偶": {
       "https://www.wogg.net": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.731732,
-          "is_best": true
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -380,15 +376,15 @@
           "status": "up",
           "latency": 1.001442,
           "is_best": true
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 3.318944,
+          "is_best": false
         }
       ],
       "https://woggpan.888484.xyz": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 1.136152,
-          "is_best": false
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -526,17 +522,17 @@
           "status": "up",
           "latency": 1.976208,
           "is_best": false
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 2.478711,
+          "is_best": true
         }
       ]
     },
     "木偶": {
       "https://www.muoua.top": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.341302,
-          "is_best": false
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -674,15 +670,15 @@
           "status": "up",
           "latency": 0.374829,
           "is_best": false
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 0.744145,
+          "is_best": false
         }
       ],
       "https://333.333291.xyz": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.365185,
-          "is_best": false
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -820,15 +816,15 @@
           "status": "up",
           "latency": 0.334235,
           "is_best": true
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 0.392233,
+          "is_best": true
         }
       ],
       "https://123.666291.xyz": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.320828,
-          "is_best": true
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -966,15 +962,15 @@
           "status": "up",
           "latency": 0.670282,
           "is_best": false
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 0.48737,
+          "is_best": false
         }
       ],
       "https://666.666291.xyz": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.433151,
-          "is_best": false
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -1112,17 +1108,17 @@
           "status": "up",
           "latency": 0.51892,
           "is_best": false
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 0.650829,
+          "is_best": false
         }
       ]
     },
     "蜡笔": {
       "https://www.mmpanpan.site": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.668304,
-          "is_best": true
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -1260,15 +1256,15 @@
           "status": "up",
           "latency": 1.702163,
           "is_best": false
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 1.002427,
+          "is_best": false
         }
       ],
       "http://tvpanpan.site": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 1.288995,
-          "is_best": false
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -1406,18 +1402,17 @@
           "status": "up",
           "latency": 0.343768,
           "is_best": true
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 0.359921,
+          "is_best": true
         }
       ]
     },
     "闪电": {
       "http://shandian.blog": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "down",
-          "latency": null,
-          "is_best": false,
-          "error_detail": "连接失败"
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "down",
@@ -1578,15 +1573,16 @@
           "latency": null,
           "is_best": false,
           "error_detail": "连接失败"
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "down",
+          "latency": null,
+          "is_best": false,
+          "error_detail": "连接失败"
         }
       ],
       "http://sd.sduc.site": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.639497,
-          "is_best": true
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -1724,17 +1720,17 @@
           "status": "up",
           "latency": 0.617787,
           "is_best": true
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 1.417847,
+          "is_best": true
         }
       ]
     },
     "多多": {
       "https://pan.yydsys.de": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.939985,
-          "is_best": false
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -1872,15 +1868,15 @@
           "status": "up",
           "latency": 1.571517,
           "is_best": false
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 2.225389,
+          "is_best": false
         }
       ],
       "https://yydsys.de5.net": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 1.143347,
-          "is_best": false
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -2018,15 +2014,15 @@
           "status": "up",
           "latency": 0.720534,
           "is_best": true
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 0.991331,
+          "is_best": false
         }
       ],
       "https://tv.214521.xyz": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.782473,
-          "is_best": true
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -2164,16 +2160,15 @@
           "status": "up",
           "latency": 1.76434,
           "is_best": false
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 0.707161,
+          "is_best": true
         }
       ],
       "https://tv.yydsys.cc": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "down",
-          "latency": null,
-          "is_best": false,
-          "error_detail": "SSL错误"
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "down",
@@ -2334,17 +2329,18 @@
           "latency": null,
           "is_best": false,
           "error_detail": "SSL错误"
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "down",
+          "latency": null,
+          "is_best": false,
+          "error_detail": "SSL错误"
         }
       ]
     },
     "欧哥": {
       "https://woog.nxog.eu.org": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.64904,
-          "is_best": false
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -2490,15 +2486,16 @@
           "latency": null,
           "is_best": false,
           "error_detail": "SSL错误"
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "down",
+          "latency": null,
+          "is_best": false,
+          "error_detail": "SSL错误"
         }
       ],
       "https://woog.430520.xyz": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.638156,
-          "is_best": true
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -2637,15 +2634,15 @@
           "status": "up",
           "latency": 0.699299,
           "is_best": true
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 0.909156,
+          "is_best": true
         }
       ],
       "https://ogkk.nxog.eu.org": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 1.419163,
-          "is_best": false
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -2791,17 +2788,18 @@
           "latency": null,
           "is_best": false,
           "error_detail": "SSL错误"
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "down",
+          "latency": null,
+          "is_best": false,
+          "error_detail": "SSL错误"
         }
       ]
     },
     "花卷": {
       "https://www.hjzhencai.top": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.482596,
-          "is_best": true
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -2939,15 +2937,16 @@
           "status": "up",
           "latency": 0.478386,
           "is_best": true
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "down",
+          "latency": null,
+          "is_best": false,
+          "error_detail": "超时"
         }
       ],
       "https://www.huanjuanwp.shop": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 5.547985,
-          "is_best": false
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -3085,17 +3084,17 @@
           "status": "up",
           "latency": 2.963761,
           "is_best": false
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 1.513669,
+          "is_best": true
         }
       ]
     },
     "虎斑": {
       "http://xhban.xyz": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.060829,
-          "is_best": false
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -3233,15 +3232,15 @@
           "status": "up",
           "latency": 0.136381,
           "is_best": false
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 0.053354,
+          "is_best": false
         }
       ],
       "http://xhban.xyz:20720": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.031003,
-          "is_best": false
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -3379,15 +3378,15 @@
           "status": "up",
           "latency": 0.0343,
           "is_best": false
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 0.027181,
+          "is_best": false
         }
       ],
       "http://38.76.197.172:16969": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.030797,
-          "is_best": false
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -3525,15 +3524,15 @@
           "status": "up",
           "latency": 0.034151,
           "is_best": false
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 0.027498,
+          "is_best": false
         }
       ],
       "http://103.40.14.172:16968": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.029581,
-          "is_best": true
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -3671,17 +3670,17 @@
           "status": "up",
           "latency": 0.033596,
           "is_best": true
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 0.026742,
+          "is_best": true
         }
       ]
     },
     "小斑": {
       "http://xsayang.fun:12512": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.074339,
-          "is_best": false
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -3819,15 +3818,15 @@
           "status": "up",
           "latency": 0.072879,
           "is_best": false
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 0.072417,
+          "is_best": false
         }
       ],
       "http://38.76.197.172:12521": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.037219,
-          "is_best": true
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -3965,15 +3964,15 @@
           "status": "up",
           "latency": 0.037401,
           "is_best": true
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 0.036834,
+          "is_best": true
         }
       ],
       "http://103.40.14.172:12512": [
-        {
-          "timestamp": "2026-12-03T19:00:54.441378",
-          "status": "up",
-          "latency": 0.129513,
-          "is_best": false
-        },
         {
           "timestamp": "2026-12-03T20:00:57.812742",
           "status": "up",
@@ -4110,6 +4109,12 @@
           "timestamp": "2026-12-04T18:01:08.267116",
           "status": "up",
           "latency": 0.121408,
+          "is_best": false
+        },
+        {
+          "timestamp": "2026-12-04T19:01:47.566225",
+          "status": "up",
+          "latency": 0.128773,
           "is_best": false
         }
       ]
